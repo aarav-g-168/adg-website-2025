@@ -1,6 +1,7 @@
 import React from 'react';
 import Image from 'next/image';
 import type { StaticImageData } from 'next/image';
+
 import DomainsHeading from '@/assets/heading.svg';
 import UiUxIcon from '@/assets/domains/d1.png';
 import IosIcon from '@/assets/domains/d2.png';
