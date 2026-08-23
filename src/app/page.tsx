@@ -68,7 +68,7 @@ export default function Home() {
               priority
             />
             <p className="text-white text-lg font-semibold tracking-widest">
-              Loading...
+              Loading....
             </p>
           </motion.div>
         )}
