@@ -19,7 +19,6 @@ export default function Home() {
 
   useEffect(() => {
     /**
-     * 🧠 What this does:
      * - Waits until next.js hydration + a stable paint
      * - Adds a fallback 2.5s timeout (so never stuck)
      * - Then triggers fade
